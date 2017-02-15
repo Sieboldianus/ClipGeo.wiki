@@ -1,5 +1,5 @@
 Data for import should be structured as follows:
-```apache
+```ini
  -[Datafolder]
  --[DataSetHistory]*
  --[02_UserData]**
