@@ -1,12 +1,12 @@
 Data for import should be structured as follows:
-```markdown
- -*[Datafolder]*
- --[DataSetHistory]
- --*[02_UserData]*
- ---*[00_Index]*
+```apache
+ -[Datafolder]
+ --[DataSetHistory]*
+ --[02_UserData]**
+ ---[00_Index]
  ----(UserLocationIndex.txt)
  ----UserGeocodeIndex.txt
- --*[03_ClippedData]*
+ --[03_ClippedData]
  ---[Outputfolder01]
  ---[Outputfolder02]
  ---[Outputfolder03]
