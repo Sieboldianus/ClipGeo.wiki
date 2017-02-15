@@ -20,7 +20,7 @@ Data for import should be structured as follows:
  ---datafile002.txt
  ---datafile003.txt
  ---datafileXXX.txt
- ...
+ ---...
  --[Datafolder02]
  ---settings.txt
  ---datafile001.txt
