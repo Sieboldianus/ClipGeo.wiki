@@ -1,5 +1,5 @@
 Data for import should be structured as follows:
-```ini
+```ruby
  -[Datafolder]
  --[DataSetHistory]*
  --[02_UserData]**
