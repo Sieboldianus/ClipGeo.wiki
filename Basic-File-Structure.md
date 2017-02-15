@@ -1,7 +1,6 @@
 Data for import should be structured as follows:
-
- -[Datafolder]  
-
+```
+ -[Datafolder]
  --[DataSetHistory]
  --[02_UserData]
  ---[00_Index]
@@ -43,3 +42,4 @@ Data for import should be structured as follows:
  ---settings.txt
  --[DatafolderXX]
  ...
+```
