@@ -1,6 +1,6 @@
 Data for import should be structured as follows:
 
- -[Datafolder]
+ <sub>-[Datafolder]
  --[DataSetHistory]*
  --[02_UserData]**
  ---[00_Index]
@@ -13,7 +13,7 @@ Data for import should be structured as follows:
  --[04_MapVis]
  <sub>---MapVis01.png
  ---MapVis02.png
- ---MapVis03.png</sup>
+ ---MapVis03.png</sup></sup>
 
 ```
  --[Datafolder01]
