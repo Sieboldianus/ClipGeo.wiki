@@ -2,5 +2,5 @@
 
 ## Resources
 
-* [Basic File Structure](/Sieboldianus/ClipGeo/wiki/Basic-File-Structure)
-* [Format Conventions](/Sieboldianus/ClipGeo/wiki/Basic-Format-Conventions)
+* [Basic File Structure](Basic-File-Structure)
+* [Format Conventions](Basic-Format-Conventions)
