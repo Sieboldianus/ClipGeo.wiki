@@ -1,9 +1,9 @@
 Data for import should be structured as follows:
 
- <sub>-[Datafolder]
- --[DataSetHistory]*
- --[02_UserData]**
- ---[00_Index]
+ <sub>*[Datafolder]
+ **[DataSetHistory]
+ **[02_UserData]
+ ***[00_Index]
  ----(UserLocationIndex.txt)
  ----UserGeocodeIndex.txt
  --[03_ClippedData]
