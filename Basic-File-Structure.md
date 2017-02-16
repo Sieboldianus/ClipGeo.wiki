@@ -1,6 +1,6 @@
 Data for import should be structured as follows:
 
- <sub>*[Datafolder]
+*[Datafolder]
      *[01_DataSetHistory]
      *[02_UserData]
         *[00_Index]
