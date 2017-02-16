@@ -1,30 +1,30 @@
 Data for import should be structured as follows:
 
 * [Datafolder]
-    <sup> * [01_DataSetHistory]</sup>
+    * [01_DataSetHistory]
     * [02_UserData]
        * [00_Index]
-           UserLocationIndex.txt*
-           UserGeocodeIndex.txt
+           <sup>UserLocationIndex.txt</sup>
+           <sup>UserGeocodeIndex.txt</sup>
     * [03_ClippedData]*
-        * [Outputfolder01]
-        * [Outputfolder02]
-        * [Outputfolder03]
+        * <sup>[Outputfolder01]</sup>
+        * <sup>[Outputfolder02]</sup>
+        * <sup>[Outputfolder03]</sup>
     * [04_MapVis]
-         * MapVis01.png
-         * MapVis02.png
-         * MapVis03.png
+         * <sup>MapVis01.png</sup>
+         * <sup>MapVis02.png</sup>
+         * <sup>MapVis03.png</sup>
     * [Datafolder01]
-         * settings.txt
-         * datafile001.txt
-         * datafile002.txt
-         * datafile003.txt
-         * datafileXXX.txt
+         * <sup>settings.txt</sup>
+         * <sup>datafile001.txt</sup>
+         * <sup>datafile002.txt</sup>
+         * <sup>datafile003.txt</sup>
+         * <sup>datafileXXX.txt</sup>
          * ...
     * [Datafolder02]
-         * settings.txt
-         * datafile001.txt
-         * datafile002.txt
-         * datafile003.txt
+         * <sup>settings.txt</sup>
+         * <sup>datafile001.txt</sup>
+         * <sup>datafile002.txt</sup>
+         * <sup>datafile003.txt</sup>
     * [DatafolderXX]
-         * ...
+         * <sup>...</sup>
