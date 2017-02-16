@@ -1,5 +1,5 @@
 Data for import should be structured as follows:
-```ruby
+```
  -[Datafolder]
  --[DataSetHistory]*
  --[02_UserData]**
@@ -11,9 +11,12 @@ Data for import should be structured as follows:
  ---[Outputfolder02]
  ---[Outputfolder03]
  --[04_MapVis]
- ---MapVis01.png
- ---MapVis02.png
- ---MapVis03.png
+ <sub>---MapVis01.png
+ <sub>---MapVis02.png
+ <sub>---MapVis03.png
+```
+
+```
  --[Datafolder01]
  ---settings.txt
  ---datafile001.txt
