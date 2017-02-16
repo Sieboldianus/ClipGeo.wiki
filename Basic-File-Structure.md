@@ -3,8 +3,8 @@ Data for import should be structured as follows:
 * <sup>[Datafolder]</sup>
     * <sup>[01_DataSetHistory]</sup>
     * <sup>[02_UserData]</sup>
-       * <sup>[00_Index]</sup>
-           <sup>UserLocationIndex.txt</sup>
+       * <sup>[00_Index]</sup></br>
+           <sup>UserLocationIndex.txt</sup></br>
            <sup>UserGeocodeIndex.txt</sup>
     * <sup>[03_ClippedData]</sup>
         * <sup>[Outputfolder01]</sup>
