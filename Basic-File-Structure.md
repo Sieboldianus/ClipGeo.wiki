@@ -8,12 +8,12 @@ Data for import should be structured as follows:
  ----UserGeocodeIndex.txt
  --[03_ClippedData]
  <sub>---[Outputfolder01]
- <sub>---[Outputfolder02]
- <sub>---[Outputfolder03]
+ ---[Outputfolder02]
+ ---[Outputfolder03]</sup>
  --[04_MapVis]
  <sub>---MapVis01.png
- <sub>---MapVis02.png
- <sub>---MapVis03.png
+ ---MapVis02.png
+ ---MapVis03.png</sup>
 
 ```
  --[Datafolder01]
