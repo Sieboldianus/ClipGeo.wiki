@@ -1,7 +1,7 @@
 Data for import should be structured as follows:
 
 * [Datafolder]
-    * <sup>[01_DataSetHistory]</sup>
+    * <sup>[01_DataSetHistory]
     * [02_UserData]
        * [00_Index]
            UserLocationIndex.txt*
@@ -27,4 +27,4 @@ Data for import should be structured as follows:
          * datafile002.txt
          * datafile003.txt
     * [DatafolderXX]
-         * ...
+         * ...</sup>
