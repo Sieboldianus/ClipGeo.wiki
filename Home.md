@@ -2,5 +2,5 @@
 
 ## Resources
 
-* [Basic File Structure](/Basic-File-Structure)
-* [Format Conventions](/Basic-Format-Conventions)
+* [Basic File Structure](Basic-File-Structure)
+* [Format Conventions](Basic-Format-Conventions)
