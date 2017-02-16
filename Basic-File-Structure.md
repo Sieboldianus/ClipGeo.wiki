@@ -1,45 +1,30 @@
 Data for import should be structured as follows:
-```ruby
- -[Datafolder]
- --[DataSetHistory]*
- --[02_UserData]**
- ---[00_Index]
- ----(UserLocationIndex.txt)
- ----UserGeocodeIndex.txt
- --[03_ClippedData]
- ---[Outputfolder01]
- ---[Outputfolder02]
- ---[Outputfolder03]
- --[04_MapVis]
- ---MapVis01.png
- ---MapVis02.png
- ---MapVis03.png
- --[Datafolder01]
- ---settings.txt
- ---datafile001.txt
- ---datafile002.txt
- ---datafile003.txt
- ---datafileXXX.txt
- ---...
- --[Datafolder02]
- ---settings.txt
- ---datafile001.txt
- ---datafile002.txt
- ---datafile003.txt
- --[Datafolder03]
- ---settings.txt
- ---datafile001.txt
- ---datafile002.txt
- ---datafile003.txt
- --[Datafolder04]
- ---settings.txt
- ---datafile001.txt
- --[Datafolder05]
- ---settings.txt
- ---datafile001.txt
- ---datafile002.txt
- --[Datafolder06]
- ---settings.txt
- --[DatafolderXX]
- ...
-```
+
+* <sup>[Datafolder]</sup>
+    * <sup>[01_DataSetHistory]</sup>
+    * <sup>[02_UserData]</sup>
+       * <sup>[00_Index]</sup>  
+           <sup>(UserLocationIndex.txt)</sup>  
+           <sup>UserGeocodeIndex.txt</sup>
+    * <sup>[03_ClippedData]</sup>
+        * <sup>[Outputfolder01]</sup>
+        * <sup>[Outputfolder02]</sup>
+        * <sup>[Outputfolder03]</sup>
+    * <sup>[04_MapVis]</sup>
+         * <sup>MapVis01.png</sup>
+         * <sup>MapVis02.png</sup>
+         * <sup>MapVis03.png</sup>
+    * <sup>[Datafolder01]</sup>
+         * <sup>settings.txt</sup>
+         * <sup>datafile001.txt</sup>
+         * <sup>datafile002.txt</sup>
+         * <sup>datafile003.txt</sup>
+         * <sup>datafileXXX.txt</sup>
+         * ...
+    * <sup>[Datafolder02]</sup>
+         * <sup>settings.txt</sup>
+         * <sup>datafile001.txt</sup>
+         * <sup>datafile002.txt</sup>
+         * <sup>datafile003.txt</sup>
+    * <sup>[DatafolderXX]</sup>
+         * <sup>...</sup>
