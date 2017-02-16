@@ -4,7 +4,7 @@ Data for import should be structured as follows:
     * <sup>[01_DataSetHistory]</sup>
     * <sup>[02_UserData]</sup>
        * <sup>[00_Index]</sup>  
-           <sup>UserLocationIndex.txt</sup>  
+           <sup>(UserLocationIndex.txt)</sup>  
            <sup>UserGeocodeIndex.txt</sup>
     * <sup>[03_ClippedData]</sup>
         * <sup>[Outputfolder01]</sup>
