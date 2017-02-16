@@ -2,5 +2,5 @@
 
 ## Resources
 
-* [Basic File Structure](/alexander.dunkel/ClipGeo/wikis/Basic-File-Structure)
-* [Format Conventions](/alexander.dunkel/ClipGeo/wikis/Basic-Format-Conventions)
+* [Basic File Structure](/Basic-File-Structure)
+* [Format Conventions](/Basic-Format-Conventions)
