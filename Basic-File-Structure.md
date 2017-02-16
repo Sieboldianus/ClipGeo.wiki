@@ -1,19 +1,19 @@
 Data for import should be structured as follows:
 
-*[Datafolder]
-     *[01_DataSetHistory]
-     *[02_UserData]
-        *[00_Index]
+* [Datafolder]
+     * [01_DataSetHistory]
+     * [02_UserData]
+        * [00_Index]
             (UserLocationIndex.txt)
             UserGeocodeIndex.txt
-    *[03_ClippedData]
-        *[Outputfolder01]
-        *[Outputfolder02]
-        *[Outputfolder03]</sup>
-    *[04_MapVis]
-         *MapVis01.png
-         *MapVis02.png
-         *MapVis03.png</sup></sup>
+    * [03_ClippedData]
+        * [Outputfolder01]
+        * [Outputfolder02]
+        * [Outputfolder03]</sup>
+    * [04_MapVis]
+         * MapVis01.png
+         * MapVis02.png
+         * MapVis03.png</sup></sup>
 
 ```
  --[Datafolder01]
