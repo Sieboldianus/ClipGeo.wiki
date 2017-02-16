@@ -1,5 +1,5 @@
 Data for import should be structured as follows:
-```
+
  -[Datafolder]
  --[DataSetHistory]*
  --[02_UserData]**
@@ -7,14 +7,13 @@ Data for import should be structured as follows:
  ----(UserLocationIndex.txt)
  ----UserGeocodeIndex.txt
  --[03_ClippedData]
- ---[Outputfolder01]
- ---[Outputfolder02]
- ---[Outputfolder03]
+ <sub>---[Outputfolder01]
+ <sub>---[Outputfolder02]
+ <sub>---[Outputfolder03]
  --[04_MapVis]
  <sub>---MapVis01.png
  <sub>---MapVis02.png
  <sub>---MapVis03.png
-```
 
 ```
  --[Datafolder01]
