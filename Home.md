@@ -3,6 +3,6 @@
 ![interface](wiki/interface.png)
 
 ## Resources
-
+* [Installation & Getting started](Installation-&-Getting-started)
 * [Basic File Structure](Basic-File-Structure)
 * [Format Conventions](Basic-Format-Conventions)
