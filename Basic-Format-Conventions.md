@@ -78,6 +78,7 @@ Currently, only the following settings are mandatory:
 		* DateTaken and UploadDate can be used to clip data between temporal extents, the format is month/day/year hour:minute:second
 		* Views also only relevant for statistics
 		* Tags contain a list of tags, separated by semicolon
+
 ### UserGeocodeIndex.txt
 
 ### UserLocationIndex.txt
