@@ -31,17 +31,15 @@ Currently, only the following settings are mandatory:
 	* maxtakendate (e.g. 1/1/2015
 * maxperfile  (e.g. '50000', max number of entries per datafile)
 
-* **Profilename** is used to display names for each dataextent on the map
-* **bottomlat, leftlong, toplat, rightlong** contain information on the spatial boundary of all points in all datafiles in each folder. The tool uses this information to exclude extents (i.e. datafolders), if they do not intersect with the selection area.
-* **querytype, minuploaddate, maxuploaddate, mintakendate, maxtakendate** timespan of the data
-* **maxperfile** maximum number of entries (= lines) in each datafile. If this number is present in the filename of datafiles, the tool builts an estimate of the total available data in the database
+**Profilename** is used to display names for each dataextent on the map. **Bottomlat, leftlong, toplat, rightlong** contain information on the spatial boundary of all points in all datafiles in each folder. The tool uses this information to exclude extents (i.e. datafolders), if they do not intersect with the selection area.
+**Querytype, minuploaddate, maxuploaddate, mintakendate, maxtakendate** timespan of the data. **Maxperfile** maximum number of entries (= lines) in each datafile. If this number is present in the filename of datafiles, the tool builts an estimate of the total available data in the database.
 
 ### datafileXXX.txt
 * File name concentions:
 	* if you want to include total number of entries per file for overall startistics, either use 'maxperfile' as part of your datafilename (e.g. mydatafile_50000_AreaXYZ.txt) or separate nameparts by '_' and use the last but one part for providing a datacount (e.g. mydatafile_4679_AreaXYZ.txt)
 	* in the above examples, the system is actually a bit redundant, since maxperfile isn't really necessary anymore
 	* don't use filenames for datafiles that contains 'settings' or start with 'log'; files named 'GridCoordinates.txt' will be ignored
-* Content convention:
+* Content conventions:
     * UTF-8 formatted
 	* comma separated
 	* in entries, all commas are replaced by semicolon
