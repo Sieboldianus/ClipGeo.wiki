@@ -1,6 +1,8 @@
 * currently, no installation is needed
 * DotNet framework 4.5 recommended
-* download debug folder and start executable or install using setup files
+* download zip file and start executable
+* in case of older DotNetFrameworks ('Singleton Error'), extract "ExtractForSingletonError_DOTNET40SQL.7z" and overwrite files)
+* put database containing point data in subfolder \Output\ for direct load
 
 ### ClipGeo Versions
 
