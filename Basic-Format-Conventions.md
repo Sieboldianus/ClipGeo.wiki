@@ -6,39 +6,19 @@ Settings are structured by the name, followed by a colon and a single space and 
 A settingsfile could look like this:
 ```
 profilename: AC_S2E1
-lat: 28.8667226311676
-lng: -3.66452177963898
 bottomlat: 18.0675865620531
 leftlong: -13.7887118444338
 toplat: 39.6658587002821
 rightlong: 6.45966828515584
 querytype: upload_time
 minuploaddate: 1/1/2007
-maxuploaddate: 1/1/2015
-geoquery: bbox
-bboxwidth: 2400
-bboxlength: 1800
-tags: 
-accuracy: 16
-safesearch: 3
-contenttype: 1
-perpage: 250
-sort: date-taken-desc
+maxuploaddate: 1/1/2017
 maxperfile: 50000
-queryname: AC_S2E1
-subgrid: True
-tilesize: 300
-subgridStart: 1
-subgridEnd: 48
-querysnooze: True
-queryWaitTime: 15
-queryAPICallWait: 1500
-ClipGeoVersion: 0.9.1.14089
 ```
 
 Currently, only the following settings are mandatory:
 
-* profilename (e.g. 'Area01')  
+* profilename (e.g. 'Area01', can be empty)  
 * bottomlat (e.g. '18.067')
 * leftlong (e.g. '-13.788')
 * toplat (e.g. '39.665')
