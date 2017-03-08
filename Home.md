@@ -6,3 +6,8 @@
 * [Installation & Getting started](Installation-&-Getting-started)
 * [Basic File Structure](Basic-File-Structure)
 * [Format Conventions](Basic-Format-Conventions)
+
+## Instruction videos
+
+In this video, I am using ClipGeo to prepare data for Tag Map generation:
+[![ClipGeo and Flickr Tag Maps](https://img.youtube.com/vi/3K_oVk4vhHE/0.jpg)](https://www.youtube.com/watch?v=3K_oVk4vhHE)
