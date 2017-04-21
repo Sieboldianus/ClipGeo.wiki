@@ -9,5 +9,7 @@
 
 ## Instruction videos
 
-In this video, I am using ClipGeo to prepare data for Tag Map generation:<br/>
-[![ClipGeo and Flickr Tag Maps](https://img.youtube.com/vi/3K_oVk4vhHE/0.jpg)](https://www.youtube.com/watch?v=3K_oVk4vhHE)
+In this video, I am using ClipGeo to prepare data for Tag Map generation:  
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=3K_oVk4vhHE
+" target="_blank"><img src="http://img.youtube.com/vi/3K_oVk4vhHE/0.jpg" 
+alt="ClipGeo and Flickr Tag Maps" width="240" height="180" border="10" /></a>
