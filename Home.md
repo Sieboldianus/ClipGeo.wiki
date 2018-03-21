@@ -9,5 +9,13 @@
 
 ## Instruction videos
 
+Here's a brief guide on how to Open ClipGeo, load data, and Export based on a spatial selection:
 * [Loading Data, Clipping and Sharing Data](instructions-01-clipping)
+
+This page shows how to create a preview map:
 * [Preview Data](instructions-02-preview)
+
+## Issue solving
+
+This page shows how to solve singleton-error, which appears on some systems with older DotNet Framework
+* [Singleton-Error](Exceptions-Singleton-Error.md)
