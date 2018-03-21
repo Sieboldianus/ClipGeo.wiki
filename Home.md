@@ -11,4 +11,3 @@
 
 * [Loading Data, Clipping and Sharing Data](instructions-01-clipping)
 * [Preview Data](instructions-02-preview)
-
