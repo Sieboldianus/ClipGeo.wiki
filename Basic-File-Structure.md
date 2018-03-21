@@ -2,9 +2,9 @@
 Data for import should be structured as follows:
 
 * <sup>[01_Input]</sup>
-    * <sup>[01_Config]</sup>
-           <sup>[sourcemapping_flickr.txt](Basic-Format-Conventions)</sup>
-           <sup>sourcemapping_myDatasourceDe.txt</sup>
+    * <sup>[01_Config]</sup>  
+           <sup>[sourcemapping_flickr.txt](Basic-Format-Conventions)</sup>  
+           <sup>sourcemapping_myDatasourceDe.txt</sup>  
     * <sup>[02_UserData]</sup>
        * <sup>[00_Index]</sup>  
            <sup>[UserLocationIndex.txt](Basic-Format-Conventions)</sup>  
@@ -25,7 +25,7 @@ Data for import should be structured as follows:
          * <sup>...</sup>
 
          
- * <sup>[01_Output]</sup>        
+* <sup>[01_Output]</sup>        
     * <sup>[01_ClippedData]</sup>
         * <sup>[Outputfolder01]</sup>
         * <sup>[Outputfolder02]</sup>
