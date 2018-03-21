@@ -18,4 +18,4 @@ This page shows how to create a preview map:
 ## Issue solving
 
 This page shows how to solve singleton-error, which appears on some systems with older DotNet Framework
-* [Singleton-Error](Exceptions-Singleton-Error.md)
+* [Singleton-Error](Exceptions-Singleton-Error)
