@@ -1,6 +1,6 @@
 * currently, no installation is needed, download [the newest version](https://github.com/Sieboldianus/ClipGeo/wiki/publish/ClipGeo_0_9_500.zip), unzip & start ClipGeo.exe
 * DotNet framework 4.5 recommended (if you get a singleton-error while loading data, e.g. map tiles don't appear, see  [these instructions](Exceptions-Singleton-Error) 
-* Store Input CSV Data in subfolder `\\\\Input\\\\` for direct load
+* Store Input CSV Data in subfolder `\01_Input\` for direct load
 
 ### ClipGeo Versions
 
